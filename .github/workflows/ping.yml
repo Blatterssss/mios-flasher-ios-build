@@ -1,0 +1,9 @@
+name: Ping
+on:
+  push:
+    branches: [diag]
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok && uname -a
